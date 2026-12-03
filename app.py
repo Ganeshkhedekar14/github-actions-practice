@@ -1,4 +1,4 @@
-# this code is from git
+# this code is from git flSK
 from flask import Flask, render_template
 app = Flask(__name__)
 
